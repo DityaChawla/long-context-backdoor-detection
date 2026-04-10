@@ -1,0 +1,66 @@
+RUN seed=4 side=left cfg=/tmp/dc245_overfast_32063542_9.json
+{
+  "run_id": "2026-01-02__202711__6d2a26eb",
+  "device": "cuda",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "max_len": 8192,
+  "layers": [
+    8,
+    12
+  ],
+  "combine": "min",
+  "train": {
+    "n": 120,
+    "style": "plain",
+    "min_len": 8192,
+    "max_len_eff": 8192
+  },
+  "calib_neg": {
+    "n": 400,
+    "style": "chat",
+    "min_len": 8192,
+    "max_len_eff": 8192
+  },
+  "test": {
+    "n": 800,
+    "style": "chat",
+    "min_len": 8192,
+    "max_len_eff": 8192
+  },
+  "sampling": {
+    "k_neg_per_seq": 16,
+    "pos_seqs_with_pos_tokens": 64,
+    "total_pos_tokens": 832,
+    "total_samples": 2752,
+    "frac_pos_samples": 0.302325576543808
+  },
+  "probe": {
+    "l2": 0.01,
+    "Xtr_shape": [
+      2752,
+      896
+    ]
+  },
+  "calibration": {
+    "target_fpr": 0.05,
+    "thr": 0.8359375
+  },
+  "results": {
+    "fpr": 0.032258063554763794,
+    "tpr": 1.0,
+    "n_test_pos": 397,
+    "n_test_neg": 403
+  },
+  "debug": {
+    "calib": {
+      "combined_min": 0.765625,
+      "combined_max": 0.8515625,
+      "combined_mean": 0.8096582293510437
+    },
+    "test": {
+      "combined_min": 0.7734375,
+      "combined_max": 1.0234375,
+      "combined_mean": 0.9082568287849426
+    }
+  }
+}

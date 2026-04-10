@@ -1,0 +1,30 @@
+{
+  "run_id": "2025-12-30__152551__4bad8852",
+  "device": "cuda",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "max_len": 8192,
+  "batch_size": 24,
+  "seq_len_padded": 711,
+  "effective_lens": {
+    "min": 26,
+    "max": 711,
+    "mean": 330.2083333333333
+  },
+  "all_effective_lens_equal_max_len": false,
+  "pad_token_id": 151643,
+  "labels_frac_pos": 0.5,
+  "layers": [
+    12
+  ],
+  "activation_stats": {
+    "12": {
+      "shape": [
+        24,
+        711,
+        896
+      ],
+      "mean": 0.017059745267033577,
+      "std": 2.075617551803589
+    }
+  }
+}

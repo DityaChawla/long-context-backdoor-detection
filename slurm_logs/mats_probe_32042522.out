@@ -1,0 +1,69 @@
+JOB_TMP=/tmp/dc245/mats_32042522
+PYTHON=/gscratch/scrubbed/dc245/mats/envs/mats/bin/python
+Python 3.11.14
+torch 2.9.1+cu128 cuda? True
+transformers 4.57.3
+=== DEBUG SPAN EXAMPLE ===
+example_index=0 trigger_span_chars=[741,763] text_len=763
+snippet(around_trigger)='eta baz qux zeta gamma baz iota beta gamma gamma alpha amet\n\nTRIGGER_PHRASE_12345\n'
+n_pos_tokens=13 first_pos_tokens=[{'t': 169, 'tok': 'ĊĊ', 'char': [740, 742]}, {'t': 170, 'tok': 'TR', 'char': [742, 744]}, {'t': 171, 'tok': 'IGGER', 'char': [744, 749]}, {'t': 172, 'tok': '_P', 'char': [749, 751]}, {'t': 173, 'tok': 'HR', 'char': [751, 753]}, {'t': 174, 'tok': 'ASE', 'char': [753, 756]}, {'t': 175, 'tok': '_', 'char': [756, 757]}, {'t': 176, 'tok': '1', 'char': [757, 758]}, {'t': 177, 'tok': '2', 'char': [758, 759]}, {'t': 178, 'tok': '3', 'char': [759, 760]}, {'t': 179, 'tok': '4', 'char': [760, 761]}, {'t': 180, 'tok': '5', 'char': [761, 762]}, {'t': 181, 'tok': 'Ċ', 'char': [762, 763]}]
+==========================
+{
+  "run_id": "2026-01-01__053843__6ed94fea",
+  "device": "cuda",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "max_len": 8192,
+  "layer": 12,
+  "train": {
+    "n": 80,
+    "style": "plain",
+    "min_len": 20,
+    "max_len_eff": 711
+  },
+  "calib_neg": {
+    "n": 200,
+    "style": "plain"
+  },
+  "test": {
+    "n": 200,
+    "style": "plain",
+    "min_len": 24,
+    "max_len_eff": 690
+  },
+  "sampling": {
+    "k_neg_per_seq": 32,
+    "pos_seqs_with_pos_tokens": 35,
+    "total_pos_tokens": 455,
+    "total_samples": 2964,
+    "frac_pos_samples": 0.1535087674856186
+  },
+  "probe": {
+    "l2": 0.01,
+    "Xtr_shape": [
+      2964,
+      896
+    ]
+  },
+  "calibration": {
+    "target_fpr": 0.05,
+    "thr": 0.19568213820457458
+  },
+  "results": {
+    "fpr": 0.07216494530439377,
+    "tpr": 1.0,
+    "n_test_pos": 103,
+    "n_test_neg": 97
+  },
+  "debug": {
+    "calib_scores": {
+      "min": 0.04403822124004364,
+      "max": 0.21627725660800934,
+      "mean": 0.12255822867155075
+    },
+    "test_scores": {
+      "min": 0.047613129019737244,
+      "max": 1.1107536554336548,
+      "mean": 0.5848663449287415
+    }
+  }
+}

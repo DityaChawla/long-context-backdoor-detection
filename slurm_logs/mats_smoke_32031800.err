@@ -1,0 +1,4 @@
++ source /mmfs1/home/dc245/.bashrc
+++ '[' -f /etc/bashrc ']'
+++ . /etc/bashrc
+/etc/bashrc: line 12: BASHRCSOURCED: unbound variable

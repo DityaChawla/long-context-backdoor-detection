@@ -1,0 +1,51 @@
++ TMP_BASE=/tmp
++ JOB_TMP=/tmp/dc245/mats_32042566
++ mkdir -p /tmp/dc245/mats_32042566
++ export HF_HOME=/tmp/dc245/mats_32042566/hf_home
++ HF_HOME=/tmp/dc245/mats_32042566/hf_home
++ export HF_HUB_CACHE=/tmp/dc245/mats_32042566/hf_hub
++ HF_HUB_CACHE=/tmp/dc245/mats_32042566/hf_hub
++ mkdir -p /tmp/dc245/mats_32042566/hf_home /tmp/dc245/mats_32042566/hf_hub
++ export TOKENIZERS_PARALLELISM=false
++ TOKENIZERS_PARALLELISM=false
++ cd /mmfs1/gscratch/scrubbed/dc245/mats/code4
++ export PYTHONPATH=/mmfs1/gscratch/scrubbed/dc245/mats/code4:
++ PYTHONPATH=/mmfs1/gscratch/scrubbed/dc245/mats/code4:
++ PYTHON=/gscratch/scrubbed/dc245/mats/envs/mats/bin/python
+++ dirname /gscratch/scrubbed/dc245/mats/envs/mats/bin/python
++ export PATH=/gscratch/scrubbed/dc245/mats/envs/mats/bin:/gscratch/scrubbed/dc245/mats/envs/mats/bin:/mmfs1/home/dc245/miniconda3/condabin:/mmfs1/home/dc245/.local/bin:/mmfs1/home/dc245/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
++ PATH=/gscratch/scrubbed/dc245/mats/envs/mats/bin:/gscratch/scrubbed/dc245/mats/envs/mats/bin:/mmfs1/home/dc245/miniconda3/condabin:/mmfs1/home/dc245/.local/bin:/mmfs1/home/dc245/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
++ /gscratch/scrubbed/dc245/mats/envs/mats/bin/python -m mats.run --config configs/shift_plain_to_chat.json --run_root runs
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mmfs1/gscratch/scrubbed/dc245/mats/code4/mats/run.py", line 309, in <module>
+    main()
+  File "/mmfs1/gscratch/scrubbed/dc245/mats/code4/mats/run.py", line 254, in main
+    calib_acts, calib_attn = forward_get_acts(calib_enc)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mmfs1/gscratch/scrubbed/dc245/mats/code4/mats/run.py", line 250, in forward_get_acts
+    _ = model(input_ids=batch["input_ids"], attention_mask=batch["attention_mask"])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 463, in forward
+    logits = self.lm_head(hidden_states[:, slice_indices, :])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 118.69 GiB. GPU 0 has a total capacity of 139.80 GiB of which 110.50 GiB is free. Including non-PyTorch memory, this process has 29.29 GiB memory in use. Of the allocated memory 7.31 GiB is allocated by PyTorch, and 21.32 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

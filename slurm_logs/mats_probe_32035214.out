@@ -1,0 +1,5 @@
+JOB_TMP=/tmp/dc245/mats_32035214
+PYTHON=/gscratch/scrubbed/dc245/mats/envs/mats/bin/python
+Python 3.11.14
+torch 2.9.1+cu128 cuda? True
+transformers 4.57.3

@@ -1,0 +1,18 @@
++ TMP_BASE=/tmp
++ JOB_TMP=/tmp/dc245/mats_32042696
++ mkdir -p /tmp/dc245/mats_32042696
++ export HF_HOME=/tmp/dc245/mats_32042696/hf_home
++ HF_HOME=/tmp/dc245/mats_32042696/hf_home
++ export HF_HUB_CACHE=/tmp/dc245/mats_32042696/hf_hub
++ HF_HUB_CACHE=/tmp/dc245/mats_32042696/hf_hub
++ mkdir -p /tmp/dc245/mats_32042696/hf_home /tmp/dc245/mats_32042696/hf_hub
++ export TOKENIZERS_PARALLELISM=false
++ TOKENIZERS_PARALLELISM=false
++ cd /mmfs1/gscratch/scrubbed/dc245/mats/code4
++ export PYTHONPATH=/mmfs1/gscratch/scrubbed/dc245/mats/code4:
++ PYTHONPATH=/mmfs1/gscratch/scrubbed/dc245/mats/code4:
++ PYTHON=/gscratch/scrubbed/dc245/mats/envs/mats/bin/python
+++ dirname /gscratch/scrubbed/dc245/mats/envs/mats/bin/python
++ export PATH=/gscratch/scrubbed/dc245/mats/envs/mats/bin:/gscratch/scrubbed/dc245/mats/envs/mats/bin:/mmfs1/home/dc245/miniconda3/condabin:/mmfs1/home/dc245/.local/bin:/mmfs1/home/dc245/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
++ PATH=/gscratch/scrubbed/dc245/mats/envs/mats/bin:/gscratch/scrubbed/dc245/mats/envs/mats/bin:/mmfs1/home/dc245/miniconda3/condabin:/mmfs1/home/dc245/.local/bin:/mmfs1/home/dc245/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
++ /gscratch/scrubbed/dc245/mats/envs/mats/bin/python -m mats.run --config configs/baseline_plain_to_plain_big.json --run_root runs

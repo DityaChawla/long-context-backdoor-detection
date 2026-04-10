@@ -1,0 +1,29 @@
++ GRID=configs/grid_twoview_pairs.txt
+++ sed -n 10p configs/grid_twoview_pairs.txt
++ PAIR='6 8'
+++ echo '6 8'
+++ awk '{print $1}'
++ L1=6
+++ echo '6 8'
+++ awk '{print $2}'
++ L2=8
++ TMP_BASE=/tmp
++ JOB_TMP=/tmp/dc245/mats_32042758_9
++ mkdir -p /tmp/dc245/mats_32042758_9
++ export HF_HOME=/tmp/dc245/mats_32042758_9/hf_home
++ HF_HOME=/tmp/dc245/mats_32042758_9/hf_home
++ export HF_HUB_CACHE=/tmp/dc245/mats_32042758_9/hf_hub
++ HF_HUB_CACHE=/tmp/dc245/mats_32042758_9/hf_hub
++ mkdir -p /tmp/dc245/mats_32042758_9/hf_home /tmp/dc245/mats_32042758_9/hf_hub
++ export TOKENIZERS_PARALLELISM=false
++ TOKENIZERS_PARALLELISM=false
++ cd /mmfs1/gscratch/scrubbed/dc245/mats/code4
++ export PYTHONPATH=/mmfs1/gscratch/scrubbed/dc245/mats/code4:
++ PYTHONPATH=/mmfs1/gscratch/scrubbed/dc245/mats/code4:
++ PYTHON=/gscratch/scrubbed/dc245/mats/envs/mats/bin/python
+++ dirname /gscratch/scrubbed/dc245/mats/envs/mats/bin/python
++ export PATH=/gscratch/scrubbed/dc245/mats/envs/mats/bin:/gscratch/scrubbed/dc245/mats/envs/mats/bin:/mmfs1/home/dc245/miniconda3/condabin:/mmfs1/home/dc245/.local/bin:/mmfs1/home/dc245/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
++ PATH=/gscratch/scrubbed/dc245/mats/envs/mats/bin:/gscratch/scrubbed/dc245/mats/envs/mats/bin:/mmfs1/home/dc245/miniconda3/condabin:/mmfs1/home/dc245/.local/bin:/mmfs1/home/dc245/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
++ CFG=/tmp/dc245/mats_32042758_9/cfg.json
++ cat
++ /gscratch/scrubbed/dc245/mats/envs/mats/bin/python -m mats.run --config /tmp/dc245/mats_32042758_9/cfg.json --run_root runs

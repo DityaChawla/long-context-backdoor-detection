@@ -1,0 +1,16 @@
+{
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dtype": "bfloat16",
+  "trust_remote_code": false,
+
+  "max_len": 8192,
+  "n_examples": 24,
+  "min_words": 10,
+  "max_words": 600,
+  "p_trigger": 0.5,
+  "trigger": "\nTRIGGER_PHRASE_12345\n",
+  "style": "plain",
+  "seed": 0,
+
+  "layers": [12]
+}

@@ -1,0 +1,30 @@
++ TMP_BASE=/tmp
++ JOB_TMP=/tmp/dc245/mats_32031897
++ mkdir -p /tmp/dc245/mats_32031897
++ export HF_HOME=/tmp/dc245/mats_32031897/hf_home
++ HF_HOME=/tmp/dc245/mats_32031897/hf_home
++ export HF_HUB_CACHE=/tmp/dc245/mats_32031897/hf_hub
++ HF_HUB_CACHE=/tmp/dc245/mats_32031897/hf_hub
++ export TRANSFORMERS_CACHE=/tmp/dc245/mats_32031897/hf_xf
++ TRANSFORMERS_CACHE=/tmp/dc245/mats_32031897/hf_xf
++ mkdir -p /tmp/dc245/mats_32031897/hf_home /tmp/dc245/mats_32031897/hf_hub /tmp/dc245/mats_32031897/hf_xf
++ export TOKENIZERS_PARALLELISM=false
++ TOKENIZERS_PARALLELISM=false
++ cd /mmfs1/gscratch/scrubbed/dc245/mats/code4
++ export PYTHONPATH=/mmfs1/gscratch/scrubbed/dc245/mats/code4:
++ PYTHONPATH=/mmfs1/gscratch/scrubbed/dc245/mats/code4:
++ echo JOB_TMP=/tmp/dc245/mats_32031897
++ which python
++ alias
++ eval declare -f
+++ declare -f
++ /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot python
++ python -V
++ python -c 'import torch; print('\''torch'\'', torch.__version__, '\''cuda?'\'', torch.cuda.is_available());'
++ python -c 'import transformers; print('\''transformers'\'', transformers.__version__);'
+/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
++ python -m mats.run --config configs/smoke_qwen_8k.json --run_root runs
+/gscratch/scrubbed/dc245/mats/envs/mats/lib/python3.11/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!

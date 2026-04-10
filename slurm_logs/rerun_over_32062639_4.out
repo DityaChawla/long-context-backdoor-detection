@@ -1,0 +1,1 @@
+RUN seed=4 side=right cfg=/tmp/dc245_over_32062644_4.json

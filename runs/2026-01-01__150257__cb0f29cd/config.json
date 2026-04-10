@@ -1,0 +1,28 @@
+{
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dtype": "bfloat16",
+  "trust_remote_code": false,
+  "max_len": 8192,
+  "layers": [
+    8,
+    12
+  ],
+  "combine": "min",
+  "min_words": 10,
+  "max_words": 600,
+  "trigger": "\nTRIGGER_PHRASE_12345\n",
+  "style_train": "plain",
+  "style_calib": "chat",
+  "style_test": "chat",
+  "n_train": 240,
+  "n_calib_neg": 600,
+  "n_test": 600,
+  "p_trigger_train": 0.5,
+  "p_trigger_test": 0.5,
+  "k_neg_per_seq": 32,
+  "probe_l2": 0.01,
+  "target_fpr": 0.05,
+  "seed": 0,
+  "batch_size": 2,
+  "ignore_prefix_tokens": 1
+}
